@@ -4,6 +4,10 @@
 
 [进校园走走](https://gzpok224.github.io/baogao-2012-campus/?visit=first-road&lite=1)　·　[先看相册](https://gzpok224.github.io/baogao-2012-campus/?album=schoolLane)　·　[楼上看落日](https://gzpok224.github.io/baogao-2012-campus/?visit=first-dusk&frame=1)
 
+[从半圆梯望向毕业树](https://gzpok224.github.io/baogao-2012-campus/?visit=alumni&shot=classTree&lite=1)　·　[先看实景新篇](https://gzpok224.github.io/baogao-2012-campus/?album=classTree)　·　[饭堂一楼](https://gzpok224.github.io/baogao-2012-campus/?album=rice)　·　[饭堂二楼](https://gzpok224.github.io/baogao-2012-campus/?album=porcelain)
+
+点纪念册里的「实景新篇」可以看 18 个新机位。选「去这里走走」可以到附近散步。念园的位置和饭堂两层的布置顺序暂按影片估计。
+
 手机左下角移动，滑动画面转头。点地图选一个位置，再选「直接到达」或「带我走」。在相册里找到喜欢的角度，也能从那里进入 3D 漫游。
 
 这是根据旧照和回忆制作的校园手办场景，部分位置和尺寸为估计值。各自在自己的浏览器中游玩，足迹保存在本机。
