@@ -6,6 +6,10 @@
 
 [从半圆梯望向毕业树](https://gzpok224.github.io/baogao-2012-campus/?visit=alumni&shot=classTree&lite=1)　·　[先看实景新篇](https://gzpok224.github.io/baogao-2012-campus/?album=classTree)　·　[饭堂一楼](https://gzpok224.github.io/baogao-2012-campus/?album=rice)　·　[饭堂二楼](https://gzpok224.github.io/baogao-2012-campus/?album=porcelain)
 
+[从泳池旁绕到双塔侧](https://gzpok224.github.io/baogao-2012-campus/?visit=east-bend&to=east-arcade&lite=1)　·　[从双塔侧走回泳池](https://gzpok224.github.io/baogao-2012-campus/?visit=east-arcade&to=east-bend&lite=1)
+
+点「带我走」，沿水庭经过毕业树，在教学楼前左转。绕过楼角，接上红砖路，就能继续走到双塔广场。也可以在地图 22 号下切换「泳池旁」「毕业树」「双塔侧」。
+
 [从泳池看两座半圆梯](https://gzpok224.github.io/baogao-2012-campus/?album=eastLine)　·　[从毕业树沿校道去直桥](https://gzpok224.github.io/baogao-2012-campus/?visit=alumni&to=eastwater&lite=1)
 
 从泳池望向教学楼，左边那座半圆梯靠校门和双塔。下楼过校道，就是围墙边的毕业树。右边那座半圆梯旁有座直桥，通向教学楼连廊。
