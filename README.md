@@ -2,13 +2,23 @@
 
 2009 年入学，2012 年毕业。沿着宝安高级中学的校道，走回高一（4）班。
 
+[校园飞行](https://gzpok224.github.io/baogao-2012-campus/?visit=school-road&fly=1&lite=1)　·　[全校俯视](https://gzpok224.github.io/baogao-2012-campus/?visit=front&fly=all&lite=1)　·　[礼堂后的网球场](https://gzpok224.github.io/baogao-2012-campus/?visit=tennis&shot=netGarden&lite=1)
+
+在室外点「飞行」，用摇杆移动、拖动画面转向，点或按住右边的箭头升降。「俯视」看脚下，「全校」看全景。飞行中点地图选一处，选「飞到上空」。点「落地」会在附近的空地停下。
+
+电脑上按 F 起飞或落地，WASD 移动，空格上升，Q 下降，Z 俯视，O 看全校，再按一次 O 回来，V 切换视角。
+
+[04 圆环庭院](https://gzpok224.github.io/baogao-2012-campus/?visit=ring&lite=1)　·　[06 红廊亭](https://gzpok224.github.io/baogao-2012-campus/?visit=red&lite=1)　·　[10 西侧网球场](https://gzpok224.github.io/baogao-2012-campus/?visit=tennis&fly=top&lite=1)　·　[14 沙地单双杠](https://gzpok224.github.io/baogao-2012-campus/?visit=bar&fly=top&lite=1)
+
+[从教学楼沿主道回宿舍](https://gzpok224.github.io/baogao-2012-campus/?visit=school-road&to=dorm&lite=1)　·　[东教学楼的夜景](https://gzpok224.github.io/baogao-2012-campus/?visit=east-night&lite=1)
+
 [进校园走走](https://gzpok224.github.io/baogao-2012-campus/?visit=first-road&lite=1)　·　[先看相册](https://gzpok224.github.io/baogao-2012-campus/?album=schoolLane)　·　[楼上看落日](https://gzpok224.github.io/baogao-2012-campus/?visit=first-dusk&frame=1)
 
 [从半圆梯望向毕业树](https://gzpok224.github.io/baogao-2012-campus/?visit=alumni&shot=classTree&lite=1)　·　[先看实景新篇](https://gzpok224.github.io/baogao-2012-campus/?album=classTree)　·　[饭堂一楼](https://gzpok224.github.io/baogao-2012-campus/?album=rice)　·　[饭堂二楼](https://gzpok224.github.io/baogao-2012-campus/?album=porcelain)
 
 [从泳池旁绕到双塔侧](https://gzpok224.github.io/baogao-2012-campus/?visit=east-bend&to=east-arcade&lite=1)　·　[从双塔侧走回泳池](https://gzpok224.github.io/baogao-2012-campus/?visit=east-arcade&to=east-bend&lite=1)
 
-点「带我走」，沿水庭经过毕业树，在教学楼前左转。绕过楼角，接上红砖路，就能继续走到双塔广场。也可以在地图 22 号下切换「泳池旁」「毕业树」「双塔侧」。
+点「带我走」，沿水庭经过毕业树，在教学楼前左转。绕过楼角，沿花坛和教学楼外廊往前走，就能继续走到双塔广场。也可以在地图 22 号下切换「泳池旁」「毕业树」「双塔侧」「夜景」。
 
 [从泳池看两座半圆梯](https://gzpok224.github.io/baogao-2012-campus/?album=eastLine)　·　[从毕业树沿校道去直桥](https://gzpok224.github.io/baogao-2012-campus/?visit=alumni&to=eastwater&lite=1)
 
